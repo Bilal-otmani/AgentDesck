@@ -1,3 +1,4 @@
+<img width="6160" height="5760" alt="bilal-otmani-agentdesck-diagram" src="https://github.com/user-attachments/assets/50d99253-46f1-4db6-97c0-8ba21eaa1364" />
 # AgentDesk
 
 Prototype Spring Boot d’un service de support e-commerce agentique, basé sur le cahier des charges du chapitre 10 du PDF fourni. Le projet utilise Spring Boot 4.0, Spring AI 2.0, Java 17, PostgreSQL/PGvector, Ollama, Kafka, Keycloak, Micrometer/OTLP et Resilience4j.
